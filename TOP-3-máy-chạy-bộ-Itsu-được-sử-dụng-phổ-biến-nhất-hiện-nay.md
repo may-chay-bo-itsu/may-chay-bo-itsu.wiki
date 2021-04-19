@@ -1,6 +1,6 @@
 <p dir="ltr" style="text-align:justify"><em>Hiện nay trên thị trường có rất nhiều dòng </em><em>máy chạy bộ Itsu</em><em> với thiết kế, màu sắc và kiểu dáng khác nhau, tuy nhiên vẫn có thể đảm bảo đem đến nhiều lợi ích đến cho người dùng. Cũng chính vì thế mà việc lựa chọn máy chạy bộ phù hợp cũng trở nên khó khăn hơn. Hãy cùng Thể thao Tài Phát đọc bài viết dưới đây để tìm hiểu về TOP 3 máy chạy bộ được yêu thích nhất hiện nay nhé!</em></p>
 
-<p dir="ltr" style="text-align:justify"><strong><span style="font-size:10pt">Follow Tme: </span><span style="color:rgb(17, 85, 204); font-size:10pt"><a class="in-cell-link" href="https://t.me/thethaotaiphat/61" target="_blank">bảo dưỡng máy chạy bộ</a></span></strong></p>
+<p dir="ltr" style="text-align:justify"><strong><span style="font-size:10pt">Follow Tme: </span><span style="color:rgb(17, 85, 204); font-size:10pt"><a class="in-cell-link" href="https://t.me/s/baoduongmaychaybo/" target="_blank">bảo dưỡng máy chạy bộ</a></span></strong></p>
 
 <h2 dir="ltr" style="text-align:justify"><strong>TOP 3 máy chạy bộ Itsu được yêu thích nhất hiện nay</strong></h2>
 
